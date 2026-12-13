@@ -61,8 +61,8 @@ A curated list of awesome ActionScript frameworks, libraries and software.
 * [perfume-dev/example-flash](https://github.com/perfume-dev/example-flash)
 * [aerys/minko-examples](https://github.com/aerys/minko-examples) - Samples for the Minko 3D engine.
 * [AS3NUI/airkinect-2-examples](https://github.com/AS3NUI/airkinect-2-examples) - AIRKinect 2.0 AIR Examples
-* [AlternativaPlatform/Alternativa3DExamples](https://github.com/AlternativaPlatform/Alternativa3DExamples) - Examples for Alternativa3D Flash 3D engine
 * [kyoji2/RobotGaiaAnt](https://github.com/kyoji2/RobotGaiaAnt) - Build website using Gaia Flash Framework + Robotlegs + Signals.
+* [AlternativaPlatform/Alternativa3DExamples](https://github.com/AlternativaPlatform/Alternativa3DExamples) - Examples for Alternativa3D Flash 3D engine
 * [inspirit/IN2ARSDKExamples](https://github.com/inspirit/IN2ARSDKExamples) - IN2AR latest SDK libs and examples
 * [richardlord/Flint-examples](https://github.com/richardlord/Flint-examples) - Example particle effects created with the Flint particle engine. The source for Flint is also on GitHub at http://github.com/richardlord/Flint
 * [ccoenraets/MobileDashboard](https://github.com/ccoenraets/MobileDashboard) - A sample dashboard application fro mobile devices
@@ -74,10 +74,10 @@ A curated list of awesome ActionScript frameworks, libraries and software.
 * [joshtynjala/starling-preloader](https://github.com/joshtynjala/starling-preloader) - An example preloader for Starling Framework running in Adobe Flash Player in a web browser *(archived)*
 * [Stray/robotlegs-demo-StrategyGame](https://github.com/Stray/robotlegs-demo-StrategyGame) - A simple strategy game built using TDD in robotlegs
 * [ccoenraets/SalesbuilderMobile](https://github.com/ccoenraets/SalesbuilderMobile)
+* [keim/wonderfl](https://github.com/keim/wonderfl) - All of my Flash experiments in Wonderfl.
 * [openfl/openfl-samples-as3](https://github.com/openfl/openfl-samples-as3) - OpenFL npm sample projects (written in ActionScript 3.0 with Apache Royale)
 * [thillerson/twitteria](https://github.com/thillerson/twitteria) - A simple twitter client for Adobe AIR, written five ways. Once with no framework, and once with four other Flex Frameworks - Cairngorm, PureMVC, Swiz, and Mate.
 * [awaystudios/Invawayders](https://github.com/awaystudios/Invawayders) - Cross-platform gaming example for Away3D in Adobe Flash & AIR, using AS3 games engine Ash
-* [keim/wonderfl](https://github.com/keim/wonderfl) - All of my Flash experiments in Wonderfl.
 * [PrimaryFeather/Memory3D](https://github.com/PrimaryFeather/Memory3D) - A simple implementation of "Memory" (also known as "Concentration") showcasing Starling's Sprite3D functionality.
 * [BabelFx/AS3-Flex-Samples](https://github.com/BabelFx/AS3-Flex-Samples) - Flex 3/4 sample applications to demonstrate usages of the BabelFx (l10nInjection) framework *(archived)*
 * [NeoGuo/StarlingPageFlip](https://github.com/NeoGuo/StarlingPageFlip) - Some Starling demos: Page Flip, 3D Cloud, Image Wrapper
@@ -338,15 +338,15 @@ A curated list of awesome ActionScript frameworks, libraries and software.
 * [FerryYoungFan/SoManyRoaches](https://github.com/FerryYoungFan/SoManyRoaches) - 满满一桌面的小强！
 * [davidderaedt/Lita](https://github.com/davidderaedt/Lita) - Adobe AIR based SQLite administration (discontinued project)
 * [mielophone/Mielophone-AIR](https://github.com/mielophone/Mielophone-AIR) - Mielophone is a minimalistic application for searching, listening, downloading and discovering new music. It mashes up together databases like MusicBrainz, Last.FM and BBCRadio to deliver complete info about songs, artists and albums. And uses unique plugin system to search for publicly available mp3s and streams for desired songs.
-* [bashtovoi/motivate-clock-desktop](https://github.com/bashtovoi/motivate-clock-desktop) - Motivate Clock Desktop App
 * [Lachhh/LachhhTools](https://github.com/Lachhh/LachhhTools) - "In your face" alerts for streamers on Tiwtch!
+* [bashtovoi/motivate-clock-desktop](https://github.com/bashtovoi/motivate-clock-desktop) - Motivate Clock Desktop App
 * [tonylukasavage/Gonzo](https://github.com/tonylukasavage/Gonzo) - A lightweight editor made specifically for markdown.
 * [destroytoday/Dwarf](https://github.com/destroytoday/Dwarf) - A lightweight AIR screen toolbox app
 * [systemed/potlatch3](https://github.com/systemed/potlatch3) - OpenStreetMap editor for desktop
 * [enricoberti/napkee](https://github.com/enricoberti/napkee) - Napkee exports Balsamiq Mockups to Twitter Bootstrap at a click of a button.
 * [florianplag/SWF-Screensaver-for-Mac](https://github.com/florianplag/SWF-Screensaver-for-Mac) - SWF Screensaver for Mac is a Flash screensaver maker. You can easily create your mac screensavers with your own SWF files. [Due to the lack of Objective C Development Know-How I'm looking for someone to fix the 10.6 + 10.7 compatibility]
-* [SSW-SCIENTIFIC/NNDD](https://github.com/SSW-SCIENTIFIC/NNDD) - ニコニコ動画専用クライアントNNDD with DMC対応 forked from https://ja.osdn.net/projects/nndd/ *(archived)*
 * [nosir/pixas-editor](https://github.com/nosir/pixas-editor) - Isometric pixel graphics editor
+* [SSW-SCIENTIFIC/NNDD](https://github.com/SSW-SCIENTIFIC/NNDD) - ニコニコ動画専用クライアントNNDD with DMC対応 forked from https://ja.osdn.net/projects/nndd/ *(archived)*
 * [renaun/CaltrainTimes](https://github.com/renaun/CaltrainTimes) - Cross platform application for viewing Caltrain train schedule.
 * [itarato/GraphMind](https://github.com/itarato/GraphMind) - Mindmap flex tool for Drupal.
 * [motchy869/marmelo](https://github.com/motchy869/marmelo) - 回路図エディタ marmelo
@@ -396,8 +396,8 @@ A curated list of awesome ActionScript frameworks, libraries and software.
 * [theflashbum/BitmapScroller](https://github.com/theflashbum/BitmapScroller) - This is a small Blitting engine to scroll bitmaps of any size.
 * [justpinegames/QuadtreeSprite-Extension](https://github.com/justpinegames/QuadtreeSprite-Extension) - QuadtreeSprite extensions for Starling. Enables efficient handling of large number of children DisplayObjects.
 * [gonchar/SAP](https://github.com/gonchar/SAP) - Particle System for Starling
-* [benrhodes/graffiti-as3-drawing-lib-touch](https://github.com/benrhodes/graffiti-as3-drawing-lib-touch) - ActionScript 3 Drawing library made for touch devices.
 * [greensock/GreenSock-AS2](https://github.com/greensock/GreenSock-AS2) - Public repository for GreenSock's ActionScript 2 libraries like GSAP (TweenLite, TweenMax, etc.). For AS3, see the GreenSock-AS3 repository and for JavaScript, see the GreenSock-JS repository. Main site: http://www.greensock.com
+* [benrhodes/graffiti-as3-drawing-lib-touch](https://github.com/benrhodes/graffiti-as3-drawing-lib-touch) - ActionScript 3 Drawing library made for touch devices.
 * [shin10/Starling-FFParticleSystem](https://github.com/shin10/Starling-FFParticleSystem) - Improved particle system for the Starling framework
 * [migurski/modestmaps-as3](https://github.com/migurski/modestmaps-as3) - Modest Maps actionscript3 port
 * [Varnius/StarlingRendererPlus](https://github.com/Varnius/StarlingRendererPlus) - Starling deferred shading and post-fx extension
@@ -418,10 +418,10 @@ A curated list of awesome ActionScript frameworks, libraries and software.
 * [nosir/pixas](https://github.com/nosir/pixas) - ActionScript library for building isometric pixel elements
 * [eternauta1337/agalthemean](https://github.com/eternauta1337/agalthemean) - Real time AGAL shader editor based on Minimole.
 * [a24/Tween24](https://github.com/a24/Tween24)
+* [roipeker/draw-lib](https://github.com/roipeker/draw-lib) - Draw is a Starling powered Graphics implementation.
 * [treefortress/TextureUtils](https://github.com/treefortress/TextureUtils) - Utilities for creating dynamic TextureAtlas's in Starling
 * [binouze/HTMLBitmapFonts](https://github.com/binouze/HTMLBitmapFonts) - Starling extension for using bitmap fonts with simplified html for styling texts
 * [mayakwd/as3-eaze-tween](https://github.com/mayakwd/as3-eaze-tween) - Eaze Tween: smart, fast, chainable and compact Flash AS3 tweening library
-* [roipeker/draw-lib](https://github.com/roipeker/draw-lib) - Draw is a Starling powered Graphics implementation.
 * [Varnius/StarlingDynamicShadows2D](https://github.com/Varnius/StarlingDynamicShadows2D) - Starling deferred renderer sample project
 
 ### Game Development
@@ -434,8 +434,8 @@ A curated list of awesome ActionScript frameworks, libraries and software.
 * [nesbox/emulator](https://github.com/nesbox/emulator) - Emulator of NES, Super Nintendo, Sega Mega Drive, GameBoy video consoles
 * [DaVikingCode/Citrus-Engine](https://github.com/DaVikingCode/Citrus-Engine) - Modern AS3 Game Engine
 * [richardlord/Ash](https://github.com/richardlord/Ash) - An Actionscript 3 entity system framework for game development
-* [analgesicproductions/Anodyne-1-Repo](https://github.com/analgesicproductions/Anodyne-1-Repo) - Anodyne 1 Source Code
 * [useflashpunk/FlashPunk](https://github.com/useflashpunk/FlashPunk) - A free ActionScript 3 library designed for developing 2D Flash games. It provides you with a fast, clean framework to prototype and develop your games in. This means that most of the dirty work (timestep, animation, input, and collision to name a few) is already coded for you and ready to go, giving you more time and energy to concentrate on the design and testing of your game.
+* [analgesicproductions/Anodyne-1-Repo](https://github.com/analgesicproductions/Anodyne-1-Repo) - Anodyne 1 Source Code
 * [tconkling/flump](https://github.com/tconkling/flump) - Exports Flash .FLAs to GPU-friendly formats
 * [jesses/wck](https://github.com/jesses/wck) - Box2d Flash Alchemy Port + World Construction Kit (AS3 Physics Engine)
 * [CreateJS/Zoe](https://github.com/CreateJS/Zoe) - Zoë is an open source tool for generating spritesheet images and frame data from SWF files. It enables illustrators to maintain a familiar workflow while generating animations for EaselJS and other formats.
@@ -443,8 +443,8 @@ A curated list of awesome ActionScript frameworks, libraries and software.
 * [DragonBones/DragonBonesAS](https://github.com/DragonBones/DragonBonesAS) - DragonBones ActionScript Runtime
 * [photonstorm/Flixel-Power-Tools](https://github.com/photonstorm/Flixel-Power-Tools) - The Flixel Power Tools are a set of plug-ins for Flixel 2.5+ to assist with your game development
 * [dianbaer/MMORPG](https://github.com/dianbaer/MMORPG) - MMORPG是一个可以用来学习ARPG核心战斗的项目（不再维护）。http://v.youku.com/v_show/id_XOTE5NDg1MTg0.html?firsttime=0
-* [tinyspeck/glitch-avatars](https://github.com/tinyspeck/glitch-avatars) - Art and source for Glitch's customizable avatars *(archived)*
 * [noio/kingdom](https://github.com/noio/kingdom) - A minimal game.
+* [tinyspeck/glitch-avatars](https://github.com/tinyspeck/glitch-avatars) - Art and source for Glitch's customizable avatars *(archived)*
 * [DragonBones/DesignPanel](https://github.com/DragonBones/DesignPanel) - DragonBones DesignPanel
 * [tinyspeck/glitch-items](https://github.com/tinyspeck/glitch-items) - Items, Inhabitants, and other assorted things from www.glitchthegame.com *(archived)*
 * [tinyspeck/glitch-client](https://github.com/tinyspeck/glitch-client) - Source for the Flash-based Glitch client *(archived)*
@@ -454,17 +454,17 @@ A curated list of awesome ActionScript frameworks, libraries and software.
 * [bym-refitted/backyard-monsters-refitted](https://github.com/bym-refitted/backyard-monsters-refitted) - The Backyard Monsters preservation project 🎮
 * [asaia/StarlingPunk](https://github.com/asaia/StarlingPunk) - StarlingPunk is a framework built on top the Starling library designed to add structure and organization to your 2D game projects. It’s perfect for rapidly prototyping ideas and promotes code reuse between projects. As you may have been able to tell from the name, StarlingPunk is heavily inspired by the popular FlashPunk framework, although its not a direct port.
 * [st33d/Ending](https://github.com/st33d/Ending) - Roguelike puzzle game
+* [5DPLAY-Game-Studio/BleachVsNaruto](https://github.com/5DPLAY-Game-Studio/BleachVsNaruto) - 死神vs火影 是一个由 剑jian 及其所属制作组 5DPLAY Game Studio 制作的同人新概念策略格斗游戏。 在这里，你可以挑战自己操作与反应的极限，也可以作为团队的核心决策这体验运筹帷幄的畅快。
 * [CreativeBottle/starlingMVC](https://github.com/CreativeBottle/starlingMVC) - IOC Framework for Starling based games
 * [byxb/Whack](https://github.com/byxb/Whack) - Whack Game Starling Project for Flash Player 11
-* [5DPLAY-Game-Studio/BleachVsNaruto](https://github.com/5DPLAY-Game-Studio/BleachVsNaruto) - 死神vs火影 是一个由 剑jian 及其所属制作组 5DPLAY Game Studio 制作的同人新概念策略格斗游戏。 在这里，你可以挑战自己操作与反应的极限，也可以作为团队的核心决策这体验运筹帷幄的畅快。
 * [MaddyThorson/Ogmo-Editor-v1](https://github.com/MaddyThorson/Ogmo-Editor-v1) - Generic level and tilemap editor for indie game developers!
 * [s9tpepper/robotlegs-starling-plugin](https://github.com/s9tpepper/robotlegs-starling-plugin) - A Robotlegs plugin that adds some Robotlegs classes to support usage with the Starling framework.
 * [mindjolt/starling-builder-editor](https://github.com/mindjolt/starling-builder-editor)
 * [jadbox/IsoHill-Game-Engine](https://github.com/jadbox/IsoHill-Game-Engine) - IsoHill is a new isometric engine for Flash Player 11 [molehill] built on top of the open 2D framework Starling. Features: Plugins - engine-wide modifications, Includes a TMX [CVS export] parser, Components - dynamic logic can be added and removed from IsoSprites, Virtually unlimited layers, Anti-aliasing of isometric tiles, deterministic framework, Mipmapping, and under BSD license
+* [pnkl1999/DDTank41](https://github.com/pnkl1999/DDTank41) - Full Source DDTank Version 41
 * [XanderXevious/DAME](https://github.com/XanderXevious/DAME) - Deadly Alien Map Editor - for 2D and isometric games.
 * [wdmir/521266750_qq_com](https://github.com/wdmir/521266750_qq_com) - massive multiplayer platform for poker online game
 * [TheDamArmada/Flash2Cocos2D](https://github.com/TheDamArmada/Flash2Cocos2D) - Library to import animations made in Flash to Cocos2D
-* [pnkl1999/DDTank41](https://github.com/pnkl1999/DDTank41) - Full Source DDTank Version 41
 * [dofera/dofedex](https://github.com/dofera/dofedex) - A Dofus Retro encyclopedia
 * [jwagner/box2d2-js](https://github.com/jwagner/box2d2-js) - Automatic port of box2dAS 2.0 to javascript
 * [Ormael13/CoCX](https://github.com/Ormael13/CoCX) - Coc source from Fenoxo with Xianxia twist and not only ^^
@@ -476,33 +476,33 @@ A curated list of awesome ActionScript frameworks, libraries and software.
 * [133spider/AQLite](https://github.com/133spider/AQLite) - A Client for AQWorlds
 * [treefortress/SpriterAS](https://github.com/treefortress/SpriterAS) - An AS3 library for rendering Spriter Animations (SCML) with Starling
 * [sticks-stuff/CPSC](https://github.com/sticks-stuff/CPSC) - Club Penguin Singleplayer Client *(archived)*
-* [claus/fc64](https://github.com/claus/fc64) - A low level Commodore 64 emulator written in Actionscript 3 *(archived)*
 * [monicanagent/cypherpoker](https://github.com/monicanagent/cypherpoker) - An open source implementation of peer to peer cryptographic poker ("Mental Poker")
+* [claus/fc64](https://github.com/claus/fc64) - A low level Commodore 64 emulator written in Actionscript 3 *(archived)*
 * [CadetEditor/CadetEngine-as](https://github.com/CadetEditor/CadetEngine-as) - CadetEngine is a component-based AS3 Scene Engine supporting 2D and 3D GPU accelerated rendering, physics, custom behaviours and 3rd party library integration. It has been designed from the ground up to be plug-and-play with editability in mind.
 * [dionjwa/Hydrax](https://github.com/dionjwa/Hydrax) - The Pushbutton Engine ported to Haxe
 * [doodlum/SkyUI-Community](https://github.com/doodlum/SkyUI-Community) - Community update of SkyUI (6.0+) with modern improvements and fixes
-* [emcmanus/flashsnes](https://github.com/emcmanus/flashsnes) - Super Nintendo in Adobe Flash
+* [FlashNightModReborn/CrazyFlashNight](https://github.com/FlashNightModReborn/CrazyFlashNight) - 闪7重置版项目
 * [ottools/ObjectBuilder](https://github.com/ottools/ObjectBuilder)
+* [emcmanus/flashsnes](https://github.com/emcmanus/flashsnes) - Super Nintendo in Adobe Flash
 * [akdcl/skeleton](https://github.com/akdcl/skeleton) - as3 skeleton for starling
+* [pixeljam/DinoRunDX](https://github.com/pixeljam/DinoRunDX)
 * [devon-o/Starling-Particle-Editor](https://github.com/devon-o/Starling-Particle-Editor) - Actionscript 3 Flash tool to create particle effect files (.pex) compatible for use with Starling and Sparrow frameworks.
 * [mikechambers/Simple-Game-Framework](https://github.com/mikechambers/Simple-Game-Framework) - An open source simple game framework that I use for my own games.
-* [pixeljam/DinoRunDX](https://github.com/pixeljam/DinoRunDX)
 * [AntKarlov/Anthill-Framework](https://github.com/AntKarlov/Anthill-Framework) - Tiny framework for creating Flash games.
 * [bot4dofus/Datafus](https://github.com/bot4dofus/Datafus) - 📚🥚 The Dofus database and socket events in JSON files. Includes the source code and more... *(archived)*
-* [FlashNightModReborn/CrazyFlashNight](https://github.com/FlashNightModReborn/CrazyFlashNight) - 闪7重置版项目
+* [Emudofus/Dofus](https://github.com/Emudofus/Dofus) - Dofus client's sources
 * [map220v/TencentPvZOL](https://github.com/map220v/TencentPvZOL)
 * [iainlobb/Gamepad](https://github.com/iainlobb/Gamepad) - Gamepad simulates an analog joystick input using the keyboard. Many times when we access key presses, what we are really doing is pretending that WASD, the arrow keys or some other combination are actually a D-pad or joystick with an X and Y axis, and 1 or 2 fire buttons. Gamepad handles the event capture, maths and other details of this for you, so you only have to think about how you want your game to respond to this input.
-* [Emudofus/Dofus](https://github.com/Emudofus/Dofus) - Dofus client's sources
 * [in4ray/firefly-sdk](https://github.com/in4ray/firefly-sdk) - Firefly - in4ray Gaming SDK
 * [johanp/Pixelizer](https://github.com/johanp/Pixelizer) - A component based game engine for AS3. Master version is currently 0.4.3. Please note, the dev branch is currently under heavy development for 0.5 and should be considered unstable. There will be a few breaking changes.
 * [HiWill/as3isolib_starling](https://github.com/HiWill/as3isolib_starling) - as3isolib starling port
 * [tdavies/Ember2](https://github.com/tdavies/Ember2) - Enitiy System for as3
 * [alecmce/xember](https://github.com/alecmce/xember) - A riff on the Ember entity system
+* [anthony-hyo/aqw-mobile](https://github.com/anthony-hyo/aqw-mobile) - AdventureQuest Worlds for Mobile and Desktop
 * [cykoder/oni](https://github.com/cykoder/oni) - OLD, NOT SUPPORTED - ActionScript 3 game engine
 * [zeh/key-action-binder-as3](https://github.com/zeh/key-action-binder-as3) - A keyboard/gamepad binder for easier game input in ActionScript *(archived)*
 * [CSmxl001/catchfish](https://github.com/CSmxl001/catchfish)
 * [joeonmars/CameraFocus](https://github.com/joeonmars/CameraFocus) - a 2D camera helper class for ActionScript 3.0 projects / Starling Framework
-* [anthony-hyo/aqw-mobile](https://github.com/anthony-hyo/aqw-mobile) - AdventureQuest Worlds for Mobile and Desktop
 * [ScripterSugar/wdfp-extractor](https://github.com/ScripterSugar/wdfp-extractor) - Export World Flipper assets, rename digested file paths, restore corrupted data and translate irregular file formats to JSON.
 * [zrong/sprite_sheet_editor](https://github.com/zrong/sprite_sheet_editor) - Sprite Sheet编辑器
 * [AdamAtomic/EZPlatformer](https://github.com/AdamAtomic/EZPlatformer) - A simple platforming game - collect coins and reach the exit to win. VERY SIMPLE.
@@ -510,25 +510,25 @@ A curated list of awesome ActionScript frameworks, libraries and software.
 * [zrong/dragonbones-for-cocos2d-x](https://github.com/zrong/dragonbones-for-cocos2d-x)
 * [mziwisky/bullet-ane](https://github.com/mziwisky/bullet-ane) - Adobe AIR native extension for the Bullet physics simulation library
 * [reyco1/PhysInjector](https://github.com/reyco1/PhysInjector) - Box2D AS3 Wrapper library with injected badassery!
-* [flashflashrevolution/rCubed](https://github.com/flashflashrevolution/rCubed) - Official Flash Flash Revolution game engine.
 * [Fenoxo/Source](https://github.com/Fenoxo/Source) - Corruption of Champions Official Code
+* [flashflashrevolution/rCubed](https://github.com/flashflashrevolution/rCubed) - Official Flash Flash Revolution game engine. *(archived)*
 * [SammyJoeOsborne/SpriterMC](https://github.com/SammyJoeOsborne/SpriterMC) - An AS3 Starling implementation for importing skeletal (and non-skeletal) animations generated with Spriter
+* [Seb-135/ee-offline](https://github.com/Seb-135/ee-offline) - Source for Everybody Edits: Offline
+* [carykh/5b](https://github.com/carykh/5b) - Flash game I developed in early 2013, first announced in this YouTube video: https://www.youtube.com/watch?v=emDpKog8v6w
 * [dolgion1/FlashPunk-JRPG-Engine](https://github.com/dolgion1/FlashPunk-JRPG-Engine) - This is an engine that enables game developers to create games in the style of old SNES style JRPGs. It's the version I'm constantly working on, on my blog there is a tutorial explaining the code. Since the code has grown too much in size for me to make individual lessons with a parallel developing code, the source here is the reference for those tutorials from now on.
 * [Gamua/Flox-AS3](https://github.com/Gamua/Flox-AS3) - The ActionScript 3 SDK for the Flox Game Backend
-* [Seb-135/ee-offline](https://github.com/Seb-135/ee-offline) - Source for Everybody Edits: Offline
 * [TylerGlaiel/GlaielGamesOldFlashSources](https://github.com/TylerGlaiel/GlaielGamesOldFlashSources) - a release of the source code for all my old flash games, for educational & preservation purposes only
-* [carykh/5b](https://github.com/carykh/5b) - Flash game I developed in early 2013, first announced in this YouTube video: https://www.youtube.com/watch?v=emDpKog8v6w
 * [NoRabbit/ND2Dx](https://github.com/NoRabbit/ND2Dx) - 2D GPU Accelerated Game Engine for Flash Stage3D
 * [poerlang/HEditor](https://github.com/poerlang/HEditor) - A Html5 Web Game Editor
-* [Dovyski/Achieve](https://github.com/Dovyski/Achieve) - Library to manage and implement achievements in a game.
 * [euske/planpathplat](https://github.com/euske/planpathplat) - Experimental Path Planning for Platformer
 * [jakevsrobots/A-House-in-California](https://github.com/jakevsrobots/A-House-in-California) - A point and click art game about nostalgia, family and memory. Finalist for the Nuovo Award at the 2011 IGF. Also featured in the Learn to Play show at Euhprat Museum of Art and the Meaningful Play 2010 conference. Made with Flixel.
 * [krechagames/starling-extensions](https://github.com/krechagames/starling-extensions) - Extensions for the Starling Framework
 * [amitp/mapgen](https://github.com/amitp/mapgen) - Simple game map generator using Perlin/Simplex noise. Used for alpha testing of Realm of the Mad God.
 * [ciathyza/tetragon](https://github.com/ciathyza/tetragon) - Tetragon is an Open Source cross-platform game engine used to develop games and applications for the web, desktop and mobile devices. It is written purely in ActionScript 3 and comfortably allows to write source code once and deploy builds to several different target platforms. Unlike most other Flash-based game engines and frameworks that allow you to develop a specific type of game or that provide a subset API to support game development, Tetragon provides a complete foundation with that any type of game can be developed, incl. resource management, debugging facilities, multi-locale support, layered extendability, a game-oriented data structure, and a lot more.
+* [Dovyski/Achieve](https://github.com/Dovyski/Achieve) - Library to manage and implement achievements in a game.
 * [mikechambers/pewpew](https://github.com/mikechambers/pewpew) - Flash based space shooter game
-* [sxmad/MarbleMap-RPG-Game-Map-Editor](https://github.com/sxmad/MarbleMap-RPG-Game-Map-Editor) - map editor for rpg games.export json config file.
 * [Rokannon/Crossbridge-Recast-Navigation](https://github.com/Rokannon/Crossbridge-Recast-Navigation) - This project is a FlasCC port to ActionScript 3.0 of C++ navigation mesh library Recast Navigation by Mikko Mononen.
+* [sxmad/MarbleMap-RPG-Game-Map-Editor](https://github.com/sxmad/MarbleMap-RPG-Game-Map-Editor) - map editor for rpg games.export json config file.
 * [Gamua/Starling-Extension-Adobe-Animate](https://github.com/Gamua/Starling-Extension-Adobe-Animate) - An extension for Starling that allows to load and display animations exported from Adobe Animate CC.
 * [arkeus/as3-controller-input](https://github.com/arkeus/as3-controller-input) - A library to abstract away Ouya and Xbox360 input and allow you to interact with controllers in games made with Adobe Air, both on PC and on the Ouya.
 * [pdyxs/Box2FP](https://github.com/pdyxs/Box2FP) - Flashpunk/Box2D Integration *(archived)*
@@ -544,16 +544,16 @@ A curated list of awesome ActionScript frameworks, libraries and software.
 * [tconkling/godmode-as3](https://github.com/tconkling/godmode-as3) - A behavior tree implementation
 * [totologic/daedalus-lib](https://github.com/totologic/daedalus-lib) - Dynamic pathfinding in dynamic environment library
 * [nashnie/Guide](https://github.com/nashnie/Guide) - 数据驱动的新手引导系统
-* [openfl/openfl-js](https://github.com/openfl/openfl-js) - Wrapper to support OpenFL HTML5 development using TypeScript, Haxe, JavaScript or ActionScript 3.0
 * [AdamHarte/ReMX](https://github.com/AdamHarte/ReMX) - 2D arcade game framework that uses the AS3 Stage3D API for GPU accelerated graphics rendering
 * [arkeus/as3-tiled-reader](https://github.com/arkeus/as3-tiled-reader) - An as3 tmx parser created for flash games.
+* [openfl/openfl-js](https://github.com/openfl/openfl-js) - Wrapper to support OpenFL HTML5 development using TypeScript, Haxe, JavaScript or ActionScript 3.0
+* [zmcj21/boxhead_res](https://github.com/zmcj21/boxhead_res)
 * [larsiusprime/CellGame--Open-Source-fork-of--CellCraft--](https://github.com/larsiusprime/CellGame--Open-Source-fork-of--CellCraft--) - A real-time strategy game that incorporates real cellular Biology. Grow your cell and fight off viruses!
 * [zenrobin/FlashMovieClipConverter](https://github.com/zenrobin/FlashMovieClipConverter) - The github home for ShaneSmit's public movieclip converter for Starling
 * [AdamAtomic/Flappybalt](https://github.com/AdamAtomic/Flappybalt) - Canabalt-themed flappy-like for http://itch.io/jam/flappyjam
 * [boycy815/fastAStar](https://github.com/boycy815/fastAStar) - 超快速4方向A*寻路
 * [matrix3d/patrollaya](https://github.com/matrix3d/patrollaya) - navmesh for laya
 * [SometimesRain/crazyclient](https://github.com/SometimesRain/crazyclient) - A hacked client for Realm of the Mad God.
-* [zmcj21/boxhead_res](https://github.com/zmcj21/boxhead_res)
 * [MattesGroeger/as3-cheats](https://github.com/MattesGroeger/as3-cheats) - Provides an easy way to use cheat codes with ActionScript 3.0.
 * [mikesoylu/fortia](https://github.com/mikesoylu/fortia) - a minimal 2D actionscript game library
 * [PushButtonLabs/PushButtonEngine](https://github.com/PushButtonLabs/PushButtonEngine) - An open source Flash game framework built around a Component-Entity system. *(archived)*
@@ -570,7 +570,6 @@ A curated list of awesome ActionScript frameworks, libraries and software.
 * [wonderyue/Animator](https://github.com/wonderyue/Animator) - A Visual FSM Editor like Unity Mecanim System
 * [F4CF/Creation-Framework](https://github.com/F4CF/Creation-Framework) - A general purpose scripting library for Fallout 4.
 * [spritebuilder/SWF-Importer](https://github.com/spritebuilder/SWF-Importer) - Air tool to convert fla/swf to SpriteBuilder CCB format
-* [qq555565/Seer-golang](https://github.com/qq555565/Seer-golang) - Golang赛尔号服务端
 
 ### Audio
 
@@ -619,9 +618,9 @@ A curated list of awesome ActionScript frameworks, libraries and software.
 * [yangq1990/SparrowPlayer](https://github.com/yangq1990/SparrowPlayer) - 麻雀播放器，采用as3开发，用于播放在线视频。包含在线视频播放器的基本功能，并且支持播放加密视频，HLS视频，分段视频等等。易扩展， 易二次开发。免费开源
 * [plepers/ATF-Encoder](https://github.com/plepers/ATF-Encoder) - Pure AS3 librairies for encode/decode ATF (Adobe Texture Format) files.
 * [og2t/HiSlope](https://github.com/og2t/HiSlope) - AS3 toolkit for making filtering the live video a smoothie
+* [openzoom/sdk](https://github.com/openzoom/sdk) - DEPRECATED: Open Source Toolkit for Multiscale Images and Zoomable User Interfaces (ZUIs)
 * [PowerflasherBR/as3potrace](https://github.com/PowerflasherBR/as3potrace) - POTrace implementation in AS3
 * [erlyvideo/hlsplayer](https://github.com/erlyvideo/hlsplayer) - HLS player for OSMF flash framework
-* [openzoom/sdk](https://github.com/openzoom/sdk) - DEPRECATED: Open Source Toolkit for Multiscale Images and Zoomable User Interfaces (ZUIs)
 * [theturtle32/Flash-Animated-GIF-Library](https://github.com/theturtle32/Flash-Animated-GIF-Library) - A wicked fast and robust AS3 library for playing Animated GIFs in Flash.
 * [fieldOfView/krpano_fovplugins](https://github.com/fieldOfView/krpano_fovplugins) - A series of plugins for krpano
 * [cccssw/rpflex](https://github.com/cccssw/rpflex) - An AS Lib for manipulate face decorations and its example project rpmobile
@@ -789,11 +788,12 @@ A curated list of awesome ActionScript frameworks, libraries and software.
 * [0x6e6562/as3-amqp](https://github.com/0x6e6562/as3-amqp) - This is an implementation of the 0-8 version of AMQP for AS3.
 * [benbjohnson/melomel](https://github.com/benbjohnson/melomel) - External ActionScript Interface.
 * [EliEladElrom/robotlegs-utilities-AntGenerator](https://github.com/EliEladElrom/robotlegs-utilities-AntGenerator) - Lightweight Ant script extensions generator for Robotlegs following best practices.
-* [srohde/OAuth](https://github.com/srohde/OAuth) - AS3/Flex OAuth Library
+* [srohde/OAuth](https://github.com/srohde/OAuth) - AS3/Flex OAuth Library *(archived)*
 * [schacon/asgit](https://github.com/schacon/asgit) - ActionScript Git library and browser implementation
 * [MixingLoom/mixingloom-core](https://github.com/MixingLoom/mixingloom-core)
 * [Neanka/MCM_0.1_AS3](https://github.com/Neanka/MCM_0.1_AS3)
 * [SmashIO/SmashFramework](https://github.com/SmashIO/SmashFramework)
+* [akijoe/honfoglalo](https://github.com/akijoe/honfoglalo) - A honfoglalo.hu 2009–2013-as Flash próbajátéka az eredeti SWF-fel, Ruffle-ben, többjátékos móddal (Go szerver)
 * [tinklondon/tink_flash_platform](https://github.com/tinklondon/tink_flash_platform) - Flash/Flex ActionScript 3.0 source from Tink Ltd (http://www.tink.ws)
 * [jankeesvw/LogMeister](https://github.com/jankeesvw/LogMeister) - LogMeister, one Flash logger to rule them all *(archived)*
 * [sectore/ThunderBoltAS3](https://github.com/sectore/ThunderBoltAS3) - Original source of ThunderBolt AS3
@@ -805,23 +805,26 @@ A curated list of awesome ActionScript frameworks, libraries and software.
 * [velara3/flexcapacitor](https://github.com/velara3/flexcapacitor)
 * [leopoldodonnell/airhttp](https://github.com/leopoldodonnell/airhttp) - An easy to integrate HTTP Server for Adobe Air applications.
 * [srohde/Twitter](https://github.com/srohde/Twitter) - *(archived)*
-* [akijoe/honfoglalo](https://github.com/akijoe/honfoglalo) - A honfoglalo.hu 2009–2013-as Flash próbajátéka az eredeti SWF-fel, Ruffle-ben, többjátékos móddal (Go szerver)
 * [smakinson/Pusher-ActionScript-Library](https://github.com/smakinson/Pusher-ActionScript-Library) - An ActionScript version of the pusher library for binding to events, etc.
 * [articulate/storyline-sdk](https://github.com/articulate/storyline-sdk) - *(archived)*
 * [cicl-stanford/csm](https://github.com/cicl-stanford/csm) - Contains all materials for the paper "A counterfactual simulation model of causal judgment".
 * [JayPavlina/super-mario-bros-crossover](https://github.com/JayPavlina/super-mario-bros-crossover)
+* [adjust/adobe_air_sdk](https://github.com/adjust/adobe_air_sdk) - This is the Adobe AIR SDK of
 * [satoshi7/ActionScript-API-for-AWS-Amazon-Web-Services-](https://github.com/satoshi7/ActionScript-API-for-AWS-Amazon-Web-Services-)
 * [victorfmaraujo/pfsense-aliases](https://github.com/victorfmaraujo/pfsense-aliases)
+* [floppystudiodev/GTAV-Scaleforms-Decompiled](https://github.com/floppystudiodev/GTAV-Scaleforms-Decompiled) - List of all decompiled scaleforms from last GTAO gamebuild 3889 (The Kortz Center Heist)
+* [hex3f/Reseer](https://github.com/hex3f/Reseer) - 赛尔号尼尔逆向工程
 * [ga1ois/Recon-2018-Montreal](https://github.com/ga1ois/Recon-2018-Montreal)
 * [Jack000/PartKAM](https://github.com/Jack000/PartKAM) - A browser-based 2.5D CAM tool
 * [piercer/flex_sdk_maven_install](https://github.com/piercer/flex_sdk_maven_install) - A project showing how to install Adobe Flex SDK's into maven repositories using descriptor files
 * [BowlerHatLLC/asconfigc](https://github.com/BowlerHatLLC/asconfigc) - Command line utility that builds ActionScript projects configured with an asconfig.json file.
 * [gachacounterfit/gachaclub](https://github.com/gachacounterfit/gachaclub) - Gacha Club full source code
+* [GoAnimate-Wrapper/GoAnimate-Studio](https://github.com/GoAnimate-Wrapper/GoAnimate-Studio) - Decompiled source code from the legacy Flash version of Vyond (June 2018).
 * [keim/CannonML](https://github.com/keim/CannonML) - Flash shmups pattern generator "Cannon Macro Language"
 * [circuitvalley/IR-Remote-Control](https://github.com/circuitvalley/IR-Remote-Control) - NEC IR Decoder/ Reciver Libarary in C For Microcontroller
-* [floppystudiodev/GTAV-Scaleforms-Decompiled](https://github.com/floppystudiodev/GTAV-Scaleforms-Decompiled) - List of all decompiled scaleforms from last GTAO gamebuild 3889 (The Kortz Center Heist)
-* [GoAnimate-Wrapper/GoAnimate-Studio](https://github.com/GoAnimate-Wrapper/GoAnimate-Studio) - Decompiled source code from the legacy Flash version of Vyond (June 2018).
+* [dearlight/Corruption-of-Champions](https://github.com/dearlight/Corruption-of-Champions) - Coc source from fenoxo
 * [myflashlab/AS3-youtube-parser-video-link](https://github.com/myflashlab/AS3-youtube-parser-video-link) - This AS3 library can parse standard youtube links like https://www.youtube.com/watch?v=QowwaefoCec and will extract different elements of that video like available direct video addresses and video thumbnail. it works with public unrestricted video files only.
 * [myflashlab/inAppPayments-ANE](https://github.com/myflashlab/inAppPayments-ANE) - Identical in-app-billing and in-app-purchase Air Native Extension for Android and iOS *(archived)*
 * [ranklau/labs](https://github.com/ranklau/labs)
+* [seanpm2001/Snowcraft](https://github.com/seanpm2001/Snowcraft) - A mirror and a recreation of the classic flash game Snowcraft (2001)
 * [TouchScript/TouchScript.as3](https://github.com/TouchScript/TouchScript.as3) - Multitouch framework for Flash
